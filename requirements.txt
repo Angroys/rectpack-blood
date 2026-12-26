@@ -1,0 +1,2 @@
+# The original that run.py compares with
+rectpack==0.2.2
